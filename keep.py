@@ -49,9 +49,9 @@ def keep_alive():
             logging.info(f"✅ 请求完成，状态码: {response.status_code}")
             
             if response.status_code == 200:
-                send_telegram_notify("✅ <b>服务访问成功</b>", f"<code>{app_url}</code>\n状态码: 200,放心使用")
+                send_telegram_notify("✅ <b>服务访问成功</b>", f"<code>{app_url}</code>\n状态码: 200\n🚀#放心使用")
             else:
-                send_telegram_notify("⚠️ <b>服务状态异常</b>", f"<code>{app_url}</code>\n状态码: {response.status_code},赶快重新部署")
+                send_telegram_notify("⚠️ <b>服务状态异常</b>", f"<code>{app_url}</code>\n状态码: {response.status_code}\n⏳#赶快重新部署")
                 
         except requests.exceptions.RequestException as e:
             error_msg = str(e)
