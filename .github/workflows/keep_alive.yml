@@ -3,7 +3,7 @@ name: 通用云平台自动保活
 on:
   workflow_dispatch:  # 允许手动点击触发
   schedule:
-    - cron: '*/15 * * * *' # 每 15 分钟运行一次，防止 Koyeb/Render 休眠
+    - cron: '*/15 * * * *' # 每 15 分钟运行一次
 
 jobs:
   keep-alive:
